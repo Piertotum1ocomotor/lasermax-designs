@@ -302,6 +302,8 @@
   border: 1px solid var(--line);
 }
 .lm-v3 .lm-person img { height: 100%; min-height: 4.8rem; object-position: center 20%; filter: saturate(.75); border-right: 1px solid var(--line); }
+.lm-v3 .lm-person img[src$="/ivanovo-staff-3.webp"] { object-view-box: inset(20% 40% 42% 18%); }
+.lm-v3 .lm-person img[src$="/vologda-staff-1.webp"] { object-view-box: inset(20% 7% 42% 51%); }
 .lm-v3 .lm-person-caption { padding: .5rem; margin: 0; }
 .lm-v3 .lm-person h3, .lm-v3 .lm-person h4 { font-size: 1.2rem; }
 .lm-v3 .lm-person p { font-family: var(--mono); font-size: .77rem; }
@@ -430,8 +432,8 @@
 
 @media (max-width: 40rem) and (max-height: 45rem) {
   .lm-v1.lm-landing .hero { min-height: max(29rem, calc(100svh - 7rem)); }
-  .lm-v2 .hero-home .hero-photo { max-height: max(12rem, calc(100svh - 29rem)); }
-  .lm-v2 .hero-home .hero-photo img { object-position: 50% 24%; }
+  .lm-v2 .hero-home .hero-photo { width: 100%; height: max(12rem, calc(100svh - 29rem)); aspect-ratio: auto; }
+  .lm-v2 .hero-home .hero-photo img { object-position: 50% 0; }
   .lm-v2 .hero-home .hero-main { padding-top: 1.35rem; }
   .lm-v3 .hero-scene { height: max(14.5rem, calc(100svh - 26rem)); }
   .lm-v3 .hero-scene h1 { font-size: clamp(2.4rem,12vw,5.3rem); }
